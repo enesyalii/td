@@ -31,4 +31,11 @@ OUTPUT_DIR="$ROOT_DIR/dist"
 mkdir -p "$OUTPUT_DIR"
 cp "$ROOT_DIR/app/build/outputs/apk/release/app-release.apk" "$OUTPUT_DIR/Web2APK-Maker.apk"
 
+# The published download lives with the website, so keep it in step with the build.
+SITE_APK="$ROOT_DIR/../docs/Web2APK-Maker.apk"
+if [[ -d "$(dirname "$SITE_APK")" ]]; then
+  cp "$OUTPUT_DIR/Web2APK-Maker.apk" "$SITE_APK"
+  echo "Updated site download: $SITE_APK"
+fi
+
 echo "Built APK: $OUTPUT_DIR/Web2APK-Maker.apk"

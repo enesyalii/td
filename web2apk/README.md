@@ -4,9 +4,8 @@ Turn any website into an installable Android APK directly on your phone.
 
 ## Download
 
-The ready-to-install APK is here:
-
-**`web2apk/dist/Web2APK-Maker.apk`**
+The ready-to-install APK is committed at **`docs/Web2APK-Maker.apk`**, which is also what the
+website serves.
 
 Copy it to your Android device, open it, and allow installation from unknown sources if prompted.
 
@@ -50,6 +49,23 @@ The script creates a signing keystore (first run only), builds the embedded WebV
 
 ```bash
 ./gradlew :app:testReleaseUnitTest
+```
+
+## Website
+
+The landing page lives in [`../docs`](../docs) and is a dependency-free static site
+(`index.html`, `styles.css`, `main.js`) that serves `Web2APK-Maker.apk` as its download.
+
+`.github/workflows/deploy-site.yml` publishes it to GitHub Pages on every push that touches
+`docs/`. Pages has to be turned on once for the repository before the workflow can deploy —
+either set **Settings → Pages → Source** to **GitHub Actions**, or set
+**Settings → Actions → General → Workflow permissions** to **Read and write** so the workflow
+can enable Pages itself.
+
+To preview locally:
+
+```bash
+cd docs && python3 -m http.server 8080
 ```
 
 ## Notes

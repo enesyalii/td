@@ -7,7 +7,7 @@
 **/build/
 .cxx/
 *.apk
-!dist/Web2APK-Maker.apk
+dist/
 captures/
 .externalNativeBuild/
 *.jks

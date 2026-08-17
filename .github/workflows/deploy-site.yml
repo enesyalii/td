@@ -7,7 +7,6 @@ on:
       - cursor/website-to-apk-maker-1cc8
     paths:
       - docs/**
-      - Web2APK-Maker.apk
       - .github/workflows/deploy-site.yml
   workflow_dispatch:
 
@@ -34,11 +33,6 @@ jobs:
         uses: actions/configure-pages@v5
         with:
           enablement: true
-
-      # The APK is committed once at the repository root; the site serves its own copy
-      # so the download button works without leaving the page.
-      - name: Stage APK alongside the site
-        run: cp Web2APK-Maker.apk docs/Web2APK-Maker.apk
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
