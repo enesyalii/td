@@ -29,10 +29,32 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
+      # Tries to turn Pages on automatically, which only succeeds when the workflow token is
+      # allowed to administer the repository. The follow-up step explains the manual fix.
       - name: Configure Pages
+        id: pages
         uses: actions/configure-pages@v5
+        continue-on-error: true
         with:
           enablement: true
+
+      - name: Explain missing Pages setup
+        if: steps.pages.outcome == 'failure'
+        run: |
+          echo "::error title=GitHub Pages is not enabled::Enable it once, then re-run this workflow."
+          {
+            echo "## GitHub Pages needs to be enabled once"
+            echo
+            echo "This workflow could not turn Pages on by itself, because the automatic"
+            echo "\`GITHUB_TOKEN\` is not allowed to administer the repository."
+            echo
+            echo "Pick either fix, then re-run this workflow:"
+            echo
+            echo "1. **Settings → Pages → Build and deployment → Source: GitHub Actions** (recommended)"
+            echo "2. **Settings → Actions → General → Workflow permissions: Read and write permissions**,"
+            echo "   which lets this workflow enable Pages on the next run."
+          } >> "$GITHUB_STEP_SUMMARY"
+          exit 1
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
