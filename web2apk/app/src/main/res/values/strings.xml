@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Web2APK Maker</string>
+    <string name="main_title">Website to APK</string>
+    <string name="main_subtitle">Turn any website into an installable Android app. Enter a URL, pick a name, and generate a signed APK you can share or install.</string>
+    <string name="hint_url">Website URL</string>
+    <string name="hint_app_name">App name (max 20 chars)</string>
+    <string name="action_generate">Generate APK</string>
+    <string name="action_share">Share APK</string>
+    <string name="action_install">Install APK</string>
+    <string name="result_title">Generated APK</string>
+    <string name="share_apk">Share APK</string>
+    <string name="apk_ready">APK generated successfully</string>
+    <string name="apk_failed">APK generation failed</string>
+    <string name="error_url_required">Enter a website URL</string>
+    <string name="error_url_scheme">URL must start with http:// or https://</string>
+    <string name="error_name_required">Enter an app name</string>
+    <string name="status_building">Building APK for %1$s…</string>
+    <string name="status_success">APK saved to:\n%1$s\n\nPackage: %2$s</string>
+    <string name="status_failed">Build failed: %1$s</string>
+</resources>

@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.Web2ApkMaker" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">#1B5E20</item>
+        <item name="colorPrimaryDark">#0D3B13</item>
+        <item name="colorAccent">#43A047</item>
+    </style>
+</resources>

@@ -1,0 +1,15 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+**/build/
+.cxx/
+*.apk
+!dist/Web2APK-Maker.apk
+captures/
+.externalNativeBuild/
+*.jks
+*.keystore
+!app/src/main/assets/signing_keystore.p12
