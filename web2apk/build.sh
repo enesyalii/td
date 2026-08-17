@@ -24,7 +24,8 @@ export ANDROID_HOME="${ANDROID_HOME:-/workspace/android-sdk}"
 export PATH="$PATH:$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/platform-tools"
 
 cd "$ROOT_DIR"
-./gradlew :template:assembleRelease :app:assembleRelease
+GRADLE="${GRADLE:-./gradlew}"
+"$GRADLE" :template:assembleRelease :app:testReleaseUnitTest :app:assembleRelease
 
 OUTPUT_DIR="$ROOT_DIR/dist"
 mkdir -p "$OUTPUT_DIR"
