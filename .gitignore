@@ -1,0 +1,3 @@
+# Local toolchains downloaded for building the Android app
+/android-sdk/
+/gradle-8.7/
