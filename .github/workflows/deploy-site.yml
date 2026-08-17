@@ -1,0 +1,50 @@
+name: Deploy site
+
+on:
+  push:
+    branches:
+      - main
+      - cursor/website-to-apk-maker-1cc8
+    paths:
+      - docs/**
+      - Web2APK-Maker.apk
+      - .github/workflows/deploy-site.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      # The APK is committed once at the repository root; the site serves its own copy
+      # so the download button works without leaving the page.
+      - name: Stage APK alongside the site
+        run: cp Web2APK-Maker.apk docs/Web2APK-Maker.apk
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

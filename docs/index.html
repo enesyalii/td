@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Web2APK Maker — Turn any website into an Android app</title>
+<meta name="description" content="Web2APK Maker builds a signed, installable Android APK from any website URL, entirely on your phone. No PC, no Android Studio, no account.">
+<meta name="theme-color" content="#0B0F14">
+<link rel="canonical" href="https://enesyalii.github.io/td/">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Web2APK Maker — Turn any website into an Android app">
+<meta property="og:description" content="Build a signed, installable Android APK from any website URL, entirely on your phone.">
+<meta property="og:url" content="https://enesyalii.github.io/td/">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2310B981'/%3E%3Cpath d='M8 11h16v2.6H8zm0 5.4h11v2.6H8zm0 5.4h14V24H8z' fill='%23041014'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+        <rect width="32" height="32" rx="8" fill="url(#bg)"/>
+        <path d="M8 11h16v2.6H8zm0 5.4h11v2.6H8zm0 5.4h14V24H8z" fill="#041014"/>
+        <defs>
+          <linearGradient id="bg" x1="0" y1="0" x2="32" y2="32">
+            <stop stop-color="#34D399"/><stop offset="1" stop-color="#22D3EE"/>
+          </linearGradient>
+        </defs>
+      </svg>
+      <span>Web2APK&nbsp;Maker</span>
+    </a>
+
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#how">How it works</a>
+      <a href="#features">Features</a>
+      <a href="#internals">Under the hood</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+
+    <a class="btn btn-sm btn-primary header-cta" href="Web2APK-Maker.apk" download>Download</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Free &amp; open source</p>
+
+        <h1>Turn any website into an&nbsp;Android&nbsp;app</h1>
+
+        <p class="lede">
+          Web2APK Maker builds a signed, installable APK from any URL — entirely on your phone.
+          No computer, no Android Studio, no account.
+        </p>
+
+        <div class="cta-row">
+          <a class="btn btn-primary" href="Web2APK-Maker.apk" download>
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="btn-icon">
+              <path d="M12 3v11m0 0 4-4m-4 4-4-4M4 19h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            Download APK
+          </a>
+          <a class="btn btn-ghost" href="https://github.com/enesyalii/td" rel="noopener">
+            View source
+          </a>
+        </div>
+
+        <dl class="hero-meta">
+          <div><dt>Size</dt><dd>6.8 MB</dd></div>
+          <div><dt>Requires</dt><dd>Android 7.0+</dd></div>
+          <div><dt>Price</dt><dd>Free</dd></div>
+        </dl>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="phone">
+          <div class="phone-screen">
+            <div class="app-bar">Web2APK Maker</div>
+            <div class="app-body">
+              <p class="app-title">Website to APK</p>
+              <p class="app-sub">Enter a URL, pick a name, and generate a signed APK.</p>
+
+              <label class="field">
+                <span>Website URL</span>
+                <em>https://news.ycombinator.com</em>
+              </label>
+
+              <label class="field">
+                <span>App name</span>
+                <em>Hacker News</em>
+              </label>
+
+              <div class="app-btn">Generate APK</div>
+
+              <div class="app-card">
+                <p class="app-card-title">Generated APK</p>
+                <p class="app-card-body">Hacker&nbsp;News.apk<br><span>com.web2apk.ta1b2c3d4</span></p>
+                <div class="app-card-actions">
+                  <span class="chip">Share</span>
+                  <span class="chip chip-solid">Install</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="how">
+    <div class="wrap">
+      <h2 class="section-title">Four taps to your own app</h2>
+      <p class="section-lede">The whole process runs offline on the device. Nothing is uploaded anywhere.</p>
+
+      <ol class="steps">
+        <li>
+          <span class="step-num">1</span>
+          <h3>Install the maker</h3>
+          <p>Download the APK and open it. Allow installs from unknown sources if Android asks.</p>
+        </li>
+        <li>
+          <span class="step-num">2</span>
+          <h3>Enter a URL and name</h3>
+          <p>Any <code>http://</code> or <code>https://</code> address, plus the name shown under the icon.</p>
+        </li>
+        <li>
+          <span class="step-num">3</span>
+          <h3>Generate</h3>
+          <p>A signed APK is produced in a second or two, ready to install.</p>
+        </li>
+        <li>
+          <span class="step-num">4</span>
+          <h3>Install or share</h3>
+          <p>Install it on the spot, or send the file to anyone else.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="features">
+    <div class="wrap">
+      <h2 class="section-title">What you get</h2>
+      <p class="section-lede">Every generated app is a real, standalone Android package.</p>
+
+      <div class="cards">
+        <article class="card">
+          <h3>Properly signed</h3>
+          <p>Each APK is signed with v1, v2, and v3 signature schemes, so it installs by sideloading without extra tools.</p>
+        </article>
+        <article class="card">
+          <h3>Installs side by side</h3>
+          <p>Every app gets its own package name derived from the URL, so you can keep as many website apps as you like.</p>
+        </article>
+        <article class="card">
+          <h3>Real fullscreen app</h3>
+          <p>Your site opens in its own task with its own icon and launcher label — no browser chrome or tabs.</p>
+        </article>
+        <article class="card">
+          <h3>Back button works</h3>
+          <p>Hardware and gesture back navigate the page history first, then exit at the entry page.</p>
+        </article>
+        <article class="card">
+          <h3>Fully offline build</h3>
+          <p>Generation happens on device. No server, no upload, no account, no telemetry.</p>
+        </article>
+        <article class="card">
+          <h3>Open source</h3>
+          <p>The maker, the app template, and the build script are all in the repository for inspection.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="internals">
+    <div class="wrap narrow">
+      <h2 class="section-title">Under the hood</h2>
+      <p class="section-lede">
+        Compiling Android apps on a phone is impractical, so Web2APK Maker takes a different route:
+        it rewrites a prebuilt template APK that ships inside the app.
+      </p>
+
+      <ol class="timeline">
+        <li><strong>Swap the config.</strong> The template's <code>assets/webapp_config.json</code> is replaced with your URL and app name.</li>
+        <li><strong>Rename the package.</strong> A placeholder in <code>AndroidManifest.xml</code> and <code>resources.arsc</code> is overwritten with a hash-derived suffix so each app is distinct.</li>
+        <li><strong>Patch the label.</strong> The launcher name is written into the resource string pool in place. That pool records each string's character count and byte count, so names are fitted to an exact UTF-8 byte budget.</li>
+        <li><strong>Repack correctly.</strong> <code>resources.arsc</code> is stored uncompressed and 4-byte aligned, which Android requires for modern apps.</li>
+        <li><strong>Re-sign.</strong> The finished archive is signed with an embedded key using v1, v2, and v3 schemes.</li>
+      </ol>
+
+      <p class="note">
+        The rewriting logic has no Android dependencies, so the whole pipeline is covered by JVM unit tests
+        that assert alignment, compression, package renaming, Unicode labels, and signature validity.
+      </p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="faq">
+    <div class="wrap narrow">
+      <h2 class="section-title">Questions</h2>
+
+      <details>
+        <summary>Why does Android warn me when installing?</summary>
+        <p>The APK is not distributed through the Play Store, so Android asks you to confirm installs from an unknown source. That prompt is standard for sideloaded apps and appears for the maker and for the apps it generates.</p>
+      </details>
+
+      <details>
+        <summary>Can I publish a generated app on the Play Store?</summary>
+        <p>Not as-is. Generated apps are signed with a key embedded in the maker, which is fine for personal use and sharing but not suitable as a Play Store upload key. The Play Store also rejects apps that only wrap a website without adding value.</p>
+      </details>
+
+      <details>
+        <summary>Will every website work?</summary>
+        <p>Most will. Sites that explicitly block embedding, or that depend on browser features unavailable in a WebView, may not behave correctly. Logins, cookies, and JavaScript all work normally.</p>
+      </details>
+
+      <details>
+        <summary>Does it work offline?</summary>
+        <p>Building an APK works completely offline. The generated app itself needs a connection to load your website, unless the site provides its own offline support.</p>
+      </details>
+
+      <details>
+        <summary>How long can the app name be?</summary>
+        <p>Up to 20 bytes of UTF-8, which is 20 characters of plain English text and fewer for accented or non-Latin scripts. The name is patched directly into the compiled resource table, which is why the budget is fixed.</p>
+      </details>
+
+      <details>
+        <summary>Can I build it myself?</summary>
+        <p>Yes. Clone the repository, then run <code>./build.sh</code> inside <code>web2apk/</code> with a JDK 17+ and the Android SDK installed. The script builds the template, runs the tests, and writes the release APK.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="section cta-band">
+    <div class="wrap narrow center">
+      <h2>Ready to make one?</h2>
+      <p>Grab the APK and turn your first site into an app in under a minute.</p>
+      <a class="btn btn-primary btn-lg" href="Web2APK-Maker.apk" download>
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="btn-icon">
+          <path d="M12 3v11m0 0 4-4m-4 4-4-4M4 19h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        Download Web2APK Maker
+      </a>
+      <p class="fineprint">6.8 MB · Android 7.0 or newer</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>Web2APK Maker — an open source project.</p>
+    <nav aria-label="Footer">
+      <a href="https://github.com/enesyalii/td" rel="noopener">Repository</a>
+      <a href="Web2APK-Maker.apk" download>Download</a>
+      <a href="#top">Back to top</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
