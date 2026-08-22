@@ -1,0 +1,3 @@
+# Tkinter GUI Builder has no third-party runtime dependencies.
+# Pillow is optional for extended image format support in exported apps.
+Pillow>=10.0.0
