@@ -1,0 +1,93 @@
+{
+  "name": "Sample App",
+  "window_title": "My Sample Application",
+  "window_width": 640,
+  "window_height": 480,
+  "background": "#f5f5f5",
+  "widgets": [
+    {
+      "id": "sample_label",
+      "widget_type": "Label",
+      "x": 40,
+      "y": 30,
+      "width": 260,
+      "height": 32,
+      "properties": {
+        "text": "Welcome to Tkinter GUI Builder",
+        "bg": "#f5f5f5",
+        "fg": "#1f2937",
+        "font": "Segoe UI 12 bold"
+      },
+      "menu_items": [],
+      "parent_id": null
+    },
+    {
+      "id": "sample_button",
+      "widget_type": "Button",
+      "x": 40,
+      "y": 80,
+      "width": 140,
+      "height": 36,
+      "properties": {
+        "text": "Click Me",
+        "bg": "#2563eb",
+        "fg": "#ffffff",
+        "font": "Segoe UI 10",
+        "command": "on_button_click"
+      },
+      "menu_items": [],
+      "parent_id": null
+    },
+    {
+      "id": "sample_entry",
+      "widget_type": "Entry",
+      "x": 40,
+      "y": 140,
+      "width": 220,
+      "height": 30,
+      "properties": {
+        "textvariable": "name_var",
+        "bg": "#ffffff",
+        "fg": "#111827",
+        "font": "Segoe UI 10"
+      },
+      "menu_items": [],
+      "parent_id": null
+    },
+    {
+      "id": "sample_menu",
+      "widget_type": "Menubutton",
+      "x": 200,
+      "y": 80,
+      "width": 120,
+      "height": 36,
+      "properties": {
+        "text": "Actions",
+        "bg": "#e5e7eb",
+        "fg": "#111827",
+        "font": "Segoe UI 10"
+      },
+      "menu_items": [
+        {
+          "label": "Say Hello",
+          "command": "on_menu_action",
+          "separator": false,
+          "submenu": []
+        },
+        {
+          "label": "",
+          "command": "",
+          "separator": true,
+          "submenu": []
+        },
+        {
+          "label": "Exit",
+          "command": "on_exit",
+          "separator": false,
+          "submenu": []
+        }
+      ],
+      "parent_id": null
+    }
+  ]
+}
